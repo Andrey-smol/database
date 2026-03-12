@@ -1,0 +1,10 @@
+HELP.md
+
+### GiGaIDE ###
+.gigaide
+.idea
+.vent
+OOP.iml
+
+### VS Code ###
+.vscode/
